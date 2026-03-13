@@ -7,8 +7,9 @@ document.getElementById("form").addEventListener("submit", (e) => {
   let output = "";
 
   for (let i = 1; i <= 10; i++) {
-    output += `${number} x ${i} = ${number * i} <br>`;
+    output += `${number} * ${i} = ${number * i} <br>`;
   }
 
   result.innerHTML = output;
 });
+
