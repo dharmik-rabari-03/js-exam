@@ -1,11 +1,14 @@
-document.getElementById("form").addEventListener("submit",(e)=>{
+document.getElementById("form").addEventListener("submit", (e) => {
   e.preventDefault();
-  
-  let number=Number(document.getElementById("number").value)
-  
-  let result=document.getElementById("result")
-  
-  for(let i=1;i<=10;i++){
-    result.textContent= i * number;
+
+  let number = Number(document.getElementById("number").value);
+  let result = document.getElementById("result");
+
+  let output = "";
+
+  for (let i = 1; i <= 10; i++) {
+    output += `${number} x ${i} = ${number * i} <br>`;
   }
-})
+
+  result.innerHTML = output;
+});
