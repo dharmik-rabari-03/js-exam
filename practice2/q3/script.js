@@ -1,0 +1,22 @@
+
+document.getElementById("form").addEventListener("submit",(e)=>{
+    e.preventDefault();
+
+
+
+    let number=Number(document.getElementById("number").value)
+
+    let result=document.getElementById("result")
+
+    let output=""
+
+    for(let i=1;i<=10;i++){
+
+        output += `${number} * ${i} = ${number*i} <br>`;
+
+
+        result.innerHTML=output
+
+    }
+
+})

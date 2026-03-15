@@ -1,0 +1,26 @@
+body{
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+form{
+    background-color: white;
+    padding: 20px;
+    width:fit-content;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+input{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+button{
+    margin-top: 10px;
+}
+
+#result{
+    margin-top: 15px;
+}
